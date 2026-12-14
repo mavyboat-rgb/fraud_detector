@@ -1,0 +1,8 @@
+pandas
+matplotlib.pyplot
+seaborn
+sciktt-learn
+imbalanced-learn
+lightgbm
+streamlit
+streamlit_option_menu
